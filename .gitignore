@@ -1,0 +1,14 @@
+# 🔹 Ignore virtual environment
+mytensor/
+
+# 🔹 Ignore model files
+model.h5
+model.keras
+
+# 🔹 Ignore dataset files
+en-fr.csv
+
+# 🔹 Ignore tokenizer files
+tgt.tokenizer.json
+tokenizer.json
+src_tokenizer.json
